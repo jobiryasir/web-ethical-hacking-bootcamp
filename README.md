@@ -65,6 +65,8 @@ The entire directory, including premium video lectures, notes, and lab files for
 > **Notice:** This repository and the linked materials are strictly for educational, informational, and authorized defensive security testing purposes. Accessing, scanning, or testing targets without explicit, prior written authorization is completely illegal. The maintainer holds absolutely no responsibility for any misuse of this data.
 
 ---
+## 📜 License
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 
 ## ⭐ Support the Project
 If you find this curriculum and these materials valuable, please consider giving this repository a **Star (⭐)** to help increase its visibility so that more students can access quality cybersecurity education for free!
